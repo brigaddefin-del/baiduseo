@@ -1,0 +1,4 @@
+http://baidu.com/[字符<10>].html
+http://baidu.com/[字符<2>].html
+
+
